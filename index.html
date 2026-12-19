@@ -205,6 +205,16 @@
   .state.pending { color: var(--pending); }
   .state.dev { color: var(--dev); }
 
+
+  .proofs { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .proofs h3 { grid-column: 1 / -1; font-size: 16px; line-height: 24px; font-weight: 600; margin: 0; }
+  .proofs figure { margin: 0; }
+  .proofs img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  .proofs figcaption { margin-top: 12px; font-size: 14px; line-height: 20px; color: var(--muted); }
+  .proofs figcaption strong { color: var(--ink); font-weight: 600; }
+  .proofs a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .proofs a:hover { text-decoration-color: var(--accent); }
+
   .also { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
   .also h3 { font-size: 16px; line-height: 24px; font-weight: 600; margin: 0 0 16px; }
   .also ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
@@ -252,6 +262,7 @@
     .node { padding: 16px; }
     .steps { grid-template-columns: 1fr; gap: 24px; }
     .also ul { grid-template-columns: 1fr; }
+    .proofs { grid-template-columns: 1fr; }
     .also li:nth-child(2) { border-top: 1px solid var(--line); }
     .contact { grid-template-columns: 1fr; align-items: start; }
   }
@@ -375,6 +386,18 @@
         <span class="state live">Live demo</span>
         <p>Approval gates, a hard spend cap and a hash chained audit in front of what an agent wants to do. One sentence in, a company plan out, and nothing runs until a named person says yes. Built for the Agent Stack 48 hackathon.</p>
       </article>
+
+      <div class="proofs">
+        <h3>Two runs, dated</h3>
+        <figure>
+          <a href="https://shuttlewright-ai-visibility-checker.shuttlewright.workers.dev/#try" rel="noopener"><img src="signal-check-run.png" alt="Signal Check report for fizzle89.github.io: 11 of 12 required checks passed, with page loads, title tag and meta description passing and a missing sitemap declaration flagged."></a>
+          <figcaption><strong>Signal Check</strong>, run against this page on 19 December 2026. 11 of 12 required checks passed, and the one fix it found was a sitemap declaration this page did not have. <a href="https://shuttlewright-ai-visibility-checker.shuttlewright.workers.dev/#try" rel="noopener">Run it on your own site</a>.</figcaption>
+        </figure>
+        <figure>
+          <a href="https://mofuseiniwrld-svg.github.io/gatehouse/" rel="noopener"><img src="gatehouse-run.png" alt="Gatehouse plan for a two person bookkeeping studio: a seven day task plan where the 12 dollar domain purchase and the publish step are both marked needs approval."></a>
+          <figcaption><strong>Gatehouse</strong>, run on 19 December 2026. One sentence in, a seven day plan out, with the 12 dollar domain purchase and the publish step both held at needs approval until a named person says yes. <a href="https://mofuseiniwrld-svg.github.io/gatehouse/" rel="noopener">Try it yourself</a>.</figcaption>
+        </figure>
+      </div>
 
       <div class="also">
         <h3>Also built</h3>
