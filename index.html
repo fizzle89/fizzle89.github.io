@@ -243,12 +243,15 @@
     .contact { grid-template-columns: 1fr; align-items: start; }
   }
   @media (max-width: 640px) {
+    header.site { position: static; }
+    .bar { height: auto; padding: 12px 0 0; flex-wrap: wrap; row-gap: 0; }
+    nav.links { order: 3; flex-basis: 100%; gap: 20px; padding: 4px 0 10px; }
+    nav.links a { font-size: 12px; line-height: 16px; padding: 6px 0; }
     .wrap { padding: 0 20px; }
     section { padding: 64px 0; }
     .tagline { padding: 72px 0; }
     h1 { font-size: 36px; line-height: 40px; }
     .tagline p { font-size: 24px; line-height: 32px; }
-    nav.links { display: none; }
     .system { grid-template-columns: 1fr; }
     .state { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 4px; }
     .credential { grid-template-columns: 1fr; }
@@ -296,7 +299,7 @@
         <a class="btn" href="mailto:fuseini.metadata@gmail.com?subject=AI%20architecture%20role">Email me</a>
         <a class="btn ghost" href="#systems">See the systems</a>
       </div>
-      <p class="proof">Cisco Introduction to Cybersecurity, <a href="https://www.credly.com/badges/cbcdb1cc-9e53-4459-8f9f-eb33170e1bd3" rel="noopener">verified credential</a>, earned 19 December 2026. Six systems live today, each with its state written down.</p>
+      <p class="proof">Cisco Introduction to Cybersecurity, <a href="https://www.credly.com/badges/cbcdb1cc-9e53-4459-8f9f-eb33170e1bd3" rel="noopener">verified credential</a>, earned 19 December 2026. Six systems and ten smaller tools below, each with its state written down.</p>
 
       <figure class="reveal" style="margin:0">
         <div class="gate" role="img" aria-label="How a build runs: I write the spec, agents build it, tests run against it, a human approves, then it ships.">
@@ -420,7 +423,7 @@
         <span class="state pending">In progress</span>
       </div>
 
-      <p class="note">I studied these myself, module by module, and published the notes before each assessment. The notes are public at <a href="https://fizzle89.github.io/study/" rel="noopener">fizzle89.github.io/study</a>. A credential proves I finished a course, not that I can run an architecture. The systems above are the part that answers that question.</p>
+      <p class="note">I studied these myself, module by module, and the notes are public at <a href="https://fizzle89.github.io/study/" rel="noopener">fizzle89.github.io/study</a>. For Networking Basics onward they go up before each assessment; the first Cisco course was written up after it, so those notes read as revision. A credential proves I finished a course, not that I can run an architecture. The systems above are the part that answers that question.</p>
     </div>
   </section>
 
